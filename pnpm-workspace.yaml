@@ -1,0 +1,25 @@
+# pnpm-workspace.yaml
+minimumReleaseAge: 10080
+# Para forzar una instalación urgente,: pnpm install --config.minimum-release-age=0
+minimumReleaseAgeExclude:
+  - '@angular/*'
+  - '@angular-devkit/*'
+  - '@angular-eslint/*'
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 10080
+# "lista blanca de excepciones" Sé que estos paquetes específicos han fallado el control de seguridad de confianza de pnpm, pero confío en ellos de todos modos. Haz una excepción y déjame instalarlos.
+trustPolicyExclude:
+  - undici-types@6.21.0
+  - ua-parser-js@0.7.41
+  - chokidar@4.0.3
+  - semver@6.3.1
+  - semver@5.7.2
+  - semver@7.6.3
+  - 'webpack@4.47.0 || 5.102.1'
+  - '@babel/core@7.28.5'
+blockExoticSubdeps: true
+allowBuilds:
+  '@parcel/watcher': set this to true or false
+  esbuild: set this to true or false
+  lmdb: set this to true or false
+  msgpackr-extract: set this to true or false
