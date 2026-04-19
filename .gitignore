@@ -41,10 +41,4 @@ testem.log
 .DS_Store
 Thumbs.db
 
-# Environments and Secrets
-.env
-.env.local
-.env.*
-servidor/.env
-src/environments/environment.ts
-src/environments/environment.development.ts
+# 
